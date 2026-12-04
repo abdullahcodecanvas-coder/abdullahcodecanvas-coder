@@ -14,7 +14,7 @@ I'm passionate about learning new technologies, solving problems, and turning id
 - 🔭 Currently building modern web applications using Angular.
 - 🌱 Learning **Angular, TypeScript, C#, and .NET**.
 - 👯 Open to collaborating on **Front-End & Full-Stack projects**.
-- 💬 Ask me about **HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, and Angular**.
+- 💬 Ask me about **HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, Angular, C#, and .NET**.
 - 🎯 My goal is to become a professional Full-Stack Developer.
 - ⚡ Fun fact: I love turning creative ideas into real-world applications and sharing my coding journey!
 
@@ -61,22 +61,40 @@ I'm passionate about learning new technologies, solving problems, and turning id
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img width="49%" src="[https://streak-stats.demolab.com/?user=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=abdullahcodecanvas-coder\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img width="49%" src="https://streak-stats.demolab.com/?user=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">   \<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&layout=compact](https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder\&theme=tokyonight\&hide_border=true\&layout=compact)" /> \</p>
+<p align="center">
+  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&layout=compact" />
+</p>
+
+---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=abdullahcodecanvas-coder&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=abdullahcodecanvas-coder\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4)" />
-\</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=abdullahcodecanvas-coder&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+</p>
+
+---
+
+## 💭 Developer Quote
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
+---
 
 ## 👀 Profile Visitors
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder\&style=for-the-badge\&color=blue)" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder&style=for-the-badge&color=blue" />
+</p>
 
+---
 
 <p align="center">
   <b>✨ Keep Learning. Keep Building. Keep Growing. ✨</b>
