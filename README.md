@@ -1,27 +1,94 @@
-# 💫 About Me:
-## About Me 👨‍💻<br><br>- 👯 I'm looking to collaborate on **Front-End & Full-Stack Web Development Projects**<br>- 🤝 I'm looking for help with **Angular, TypeScript, and .NET Development**<br>- 🌱 I'm currently learning **Angular, TypeScript, .NET, and Full-Stack Development**<br>- 💬 Ask me about **HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, Angular, C#, and .NET**<br>- ⚡ Fun fact: **I love turning creative ideas into real-world web applications and sharing my coding journey through CodeCanvas Abdullah!**
+# 👋 Hey, I'm Abdullah Mahmoud!
 
+### 💻 Front-End Developer | Aspiring Full-Stack Developer
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/profile.php?id=100079964976582) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/abd3llah_cv/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/in/abdallah-mahmoud-89a26140b) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@https://www.tiktok.com/@abdullahcodecanvas) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@Abdullah.Mahmoud2007) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdullah.codecanvas@gmail.com) 
+I enjoy building modern, responsive, and user-friendly web applications.  
+I'm passionate about learning new technologies, solving problems, and turning ideas into real-world projects.
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=CodeCanvasByAbdullah&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=CodeCanvasByAbdullah&theme=highcontrast&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=CodeCanvasByAbdullah&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=CodeCanvasByAbdullah&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=CodeCanvasByAbdullah&limit=5&theme=dark&combine_all_yearly_contributions=true)
+🚀 **CodeCanvas Abdullah** — A space for creativity in programming.
 
 ---
-[![](https://komarev.com/ghpvc/?username=CodeCanvasByAbdullah&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+- 🔭 Currently building modern web applications using Angular.
+- 🌱 Learning **Angular, TypeScript, C#, and .NET**.
+- 👯 Open to collaborating on **Front-End & Full-Stack projects**.
+- 💬 Ask me about **HTML, CSS, JavaScript, Bootstrap, Tailwind CSS, and Angular**.
+- 🎯 My goal is to become a professional Full-Stack Developer.
+- ⚡ Fun fact: I love turning creative ideas into real-world applications and sharing my coding journey!
+
+---
+
+## 🌐 Connect With Me
+
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/profile.php?id=100079964976582)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abd3llah_cv/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdallah-mahmoud-89a26140b/)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@abdullahcodecanvas)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Abdullah.Mahmoud2007)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullah.codecanvas@gmail.com)
+
+---
+
+## 🛠️ Tech Stack
+
+### 🎨 Front-End Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
+### 🎨 Frameworks & UI Libraries
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+### ⚙️ Programming & Backend
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+### 🔧 Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+---
+
+## 📊 GitHub Statistics
+
+![](https://github-readme-stats.shion.dev/api?username=CodeCanvasByAbdullah&theme=tokyonight&hide_border=true&include_all_commits=true)
+
+![](https://streak-stats.demolab.com/?user=CodeCanvasByAbdullah&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=CodeCanvasByAbdullah&theme=tokyonight&hide_border=true&layout=compact)
+
+---
+
+## 🏆 GitHub Trophies
+
+![](https://github-profile-trophy.vercel.app/?username=CodeCanvasByAbdullah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+
+---
+
+## 💭 Developer Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+---
+
+## 👀 Profile Visitors
+
+![](https://komarev.com/ghpvc/?username=CodeCanvasByAbdullah&style=for-the-badge&color=blue)
+
+---
+
+<p align="center">
+  <b>✨ Keep Learning. Keep Building. Keep Growing. ✨</b>
+  <br>
+  Made with ❤️ by CodeCanvas Abdullah
+</p>
