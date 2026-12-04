@@ -1,40 +1,17 @@
-name: GitHub Metrics
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  github-metrics:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate GitHub Metrics
-        uses: lowlighter/metrics@v3.34
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: abdullahcodecanvas-coder
-          template: classic
-          filename: metrics.svg
-          committer_token: ${{ secrets.GITHUB_TOKEN }}
-          base: header, activity, community, repositories
-          config_timezone: Africa/Cairo
-          config_theme: github_dark
-
-          # اللغات
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_sections: most-used
-          plugin_languages_details: percentage, bytes-size
-          plugin_languages_indepth: yes
-
-          # إضافات تحسّن الشكل
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
-          plugin_habits: yes
-          plugin_habits_days: 14
-          plugin_habits_facts: no
-          plugin_habits_charts: yes
+- name: Generate GitHub Metrics
+  uses: lowlighter/metrics@v3.34
+  with:
+    token: ${{ secrets.METRICS_TOKEN }}
+    user: abdullahcodecanvas-coder
+    template: classic
+    filename: metrics.svg
+    committer_token: ${{ secrets.GITHUB_TOKEN }}
+    committer_branch: main
+    committer_message: "chore: update metrics"
+    base: header, activity, community, repositories
+    config_timezone: Africa/Cairo
+    config_theme: github_dark
+    plugin_languages: yes
+    plugin_languages_limit: 8
+    plugin_languages_sections: most-used
+    plugin_languages_details: percentage, bytes-size
