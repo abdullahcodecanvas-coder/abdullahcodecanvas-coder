@@ -61,31 +61,22 @@ I'm passionate about learning new technologies, solving problems, and turning id
 
 ## 📊 GitHub Statistics
 
-![](https://github-readme-stats.shion.dev/api?username=CodeCanvasByAbdullah&theme=tokyonight&hide_border=true&include_all_commits=true)
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" />   \<img width="49%" src="[https://streak-stats.demolab.com/?user=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=abdullahcodecanvas-coder\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-![](https://streak-stats.demolab.com/?user=CodeCanvasByAbdullah&theme=tokyonight&hide_border=true)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=CodeCanvasByAbdullah&theme=tokyonight&hide_border=true&layout=compact)
-
----
+\<p align="center">   \<img width="50%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&layout=compact](https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder\&theme=tokyonight\&hide_border=true\&layout=compact)" /> \</p>
 
 ## 🏆 GitHub Trophies
 
-![](https://github-profile-trophy.vercel.app/?username=CodeCanvasByAbdullah&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
-
----
-
-## 💭 Developer Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=abdullahcodecanvas-coder&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4](https://github-profile-trophy.vercel.app/?username=abdullahcodecanvas-coder\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=4)" />
+\</p>
 
 ## 👀 Profile Visitors
 
-![](https://komarev.com/ghpvc/?username=CodeCanvasByAbdullah&style=for-the-badge&color=blue)
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder&style=for-the-badge&color=blue](https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder\&style=for-the-badge\&color=blue)" />
+\</p>
 
----
 
 <p align="center">
   <b>✨ Keep Learning. Keep Building. Keep Growing. ✨</b>
