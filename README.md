@@ -62,12 +62,12 @@ I'm passionate about learning new technologies, solving problems, and turning id
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&include_all_commits=true" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder&show_icons=true&theme=tokyonight&hide_border=true" />
   <img width="49%" src="https://streak-stats.demolab.com/?user=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&layout=compact" />
+  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -75,10 +75,8 @@ I'm passionate about learning new technologies, solving problems, and turning id
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abdullahcodecanvas-coder&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+  <img src="https://github-profile-trophy.vercel.app/?username=abdullahcodecanvas-coder&theme=tokyonight&no-frame=true&margin-w=4" />
 </p>
-
----
 
 ## 💭 Developer Quote
 
