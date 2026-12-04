@@ -19,10 +19,8 @@ jobs:
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           user: abdullahcodecanvas-coder
-
           template: classic
           filename: metrics.svg
-
           base: header, activity, community, repositories
           config_timezone: Africa/Cairo
           config_theme: github_dark
