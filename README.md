@@ -22,12 +22,26 @@ I'm passionate about learning new technologies, solving problems, and turning id
 
 ## 🌐 Connect With Me
 
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/profile.php?id=100079964976582)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/abd3llah_cv/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdallah-mahmoud-89a26140b/)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@abdullahcodecanvas)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@Abdullah.Mahmoud2007)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullah.codecanvas@gmail.com)
+<p align="left">
+<a href="https://facebook.com/profile.php?id=100079964976582">
+<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+</a>
+<a href="https://www.instagram.com/abd3llah_cv/">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/abdallah-mahmoud-89a26140b/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.tiktok.com/@abdullahcodecanvas">
+<img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" />
+</a>
+<a href="https://youtube.com/@Abdullah.Mahmoud2007">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+</a>
+<a href="mailto:abdullah.codecanvas@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
 
 ---
 
@@ -62,26 +76,15 @@ I'm passionate about learning new technologies, solving problems, and turning id
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img width="49%" src="https://streak-stats.demolab.com/?user=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="./metrics.svg" width="100%" alt="GitHub Metrics" />
 </p>
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=abdullahcodecanvas-coder&theme=tokyonight&no-frame=true&margin-w=4" />
-</p>
-
 ## 💭 Developer Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
 </p>
 
 ---
@@ -89,13 +92,13 @@ I'm passionate about learning new technologies, solving problems, and turning id
 ## 👀 Profile Visitors
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder&style=for-the-badge&color=blue" />
+  <img src="https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder&style=for-the-badge&color=blue" alt="Profile Visitors" />
 </p>
 
 ---
 
 <p align="center">
   <b>✨ Keep Learning. Keep Building. Keep Growing. ✨</b>
-  <br>
+  <br />
   Made with ❤️ by CodeCanvas Abdullah
 </p>
