@@ -96,10 +96,6 @@ status: Open to collaborate 🤝
 </p>
 
 <p align="center">
-  <img src="./metrics.svg" width="100%" alt="GitHub Metrics" />
-</p>
-
-<p align="center">
   <img src="https://ghchart.rshah.org/24c6dc/abdullahcodecanvas-coder" width="90%" alt="Contribution Chart" />
 </p>
 
