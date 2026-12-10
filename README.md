@@ -86,8 +86,9 @@ status: Open to collaborate 🤝
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdullahcodecanvas-coder&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&include_all_commits=true" height="170" alt="Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahcodecanvas-coder&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" height="170" alt="Top Languages" />
+  <img src="https://img.shields.io/github/followers/abdullahcodecanvas-coder?style=for-the-badge&logo=github&color=24c6dc&labelColor=1a1b27" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/abdullahcodecanvas-coder?style=for-the-badge&logo=github&color=7aa2f7&labelColor=1a1b27&label=Stars" alt="Stars" />
+  <img src="https://img.shields.io/badge/Public%20Repos-GitHub-bb9af7?style=for-the-badge&logo=github&labelColor=1a1b27" alt="Repos" />
 </p>
 
 <p align="center">
@@ -99,7 +100,7 @@ status: Open to collaborate 🤝
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdullahcodecanvas-coder&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
+  <img src="https://ghchart.rshah.org/24c6dc/abdullahcodecanvas-coder" width="90%" alt="Contribution Chart" />
 </p>
 
 ---
