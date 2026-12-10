@@ -1,25 +1,25 @@
 <!-- ============ HEADER BANNER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=230&section=header&text=Abdullah%20Mahmoud&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Front-End%20Developer%20%7C%20Aspiring%20Full-Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1d0e,50:b8321a,100:ff8c1a&height=230&section=header&text=Abdullah%20Mahmoud&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Front-End%20Developer%20%7C%20Aspiring%20Full-Stack%20Developer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="header" />
 </p>
 
 <!-- ============ TYPING ANIMATION ============ -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=24C6DC&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Abdullah+%F0%9F%91%8B;Front-End+Developer+%F0%9F%92%BB;Building+modern+apps+with+Angular+%F0%9F%9A%80;Learning+C%23+%26+.NET+to+go+Full-Stack+%E2%9A%A1;Turning+ideas+into+real-world+projects+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF8C1A&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Abdullah+%F0%9F%91%8B;Front-End+Developer+%F0%9F%92%BB;Building+modern+apps+with+Angular+%F0%9F%9A%80;Learning+C%23+%26+.NET+to+go+Full-Stack+%E2%9A%A1;Turning+ideas+into+real-world+projects+%E2%9C%A8" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/Angular-C1121F?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-E8590C?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-FF8C1A?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/.NET-8B5A2B?style=for-the-badge&logo=dotnet&logoColor=white" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder&label=Profile%20Views&color=24c6dc&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/abdullahcodecanvas-coder?label=Followers&style=flat-square&color=302b63" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=abdullahcodecanvas-coder&label=Profile%20Views&color=ff7a18&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/abdullahcodecanvas-coder?label=Followers&style=flat-square&color=8b5a2b" alt="Followers" />
 </p>
 
 ---
@@ -86,17 +86,17 @@ status: Open to collaborate 🤝
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/abdullahcodecanvas-coder?style=for-the-badge&logo=github&color=24c6dc&labelColor=1a1b27" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/abdullahcodecanvas-coder?style=for-the-badge&logo=github&color=7aa2f7&labelColor=1a1b27&label=Stars" alt="Stars" />
-  <img src="https://img.shields.io/badge/Public%20Repos-GitHub-bb9af7?style=for-the-badge&logo=github&labelColor=1a1b27" alt="Repos" />
+  <img src="https://img.shields.io/github/followers/abdullahcodecanvas-coder?style=for-the-badge&logo=github&color=ff7a18&labelColor=1f130d" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/abdullahcodecanvas-coder?style=for-the-badge&logo=github&color=d9480f&labelColor=1f130d&label=Stars" alt="Stars" />
+  <img src="https://img.shields.io/badge/Public%20Repos-GitHub-8b5a2b?style=for-the-badge&logo=github&labelColor=1f130d" alt="Repos" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=abdullahcodecanvas-coder&theme=tokyonight&hide_border=true&border_radius=12" alt="Streak" />
+  <img src="https://streak-stats.demolab.com?user=abdullahcodecanvas-coder&background=1F130D&ring=FF7A18&fire=FF4500&currStreakNum=FFB067&sideNums=FF7A18&currStreakLabel=E8590C&sideLabels=D9A066&dates=A9754F&stroke=8B5A2B&hide_border=true&border_radius=12" alt="Streak" />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/24c6dc/abdullahcodecanvas-coder" width="90%" alt="Contribution Chart" />
+  <img src="https://ghchart.rshah.org/ff7a18/abdullahcodecanvas-coder" width="90%" alt="Contribution Chart" />
 </p>
 
 ---
@@ -104,12 +104,12 @@ status: Open to collaborate 🤝
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdallah-mahmoud-89a26140b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:abdullah.codecanvas@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://youtube.com/@Abdullah.Mahmoud2007"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://www.tiktok.com/@abdullahcodecanvas"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
-  <a href="https://www.instagram.com/abd3llah_cv/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://facebook.com/profile.php?id=100079964976582"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/abdallah-mahmoud-89a26140b/"><img src="https://img.shields.io/badge/LinkedIn-8B5A2B?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:abdullah.codecanvas@gmail.com"><img src="https://img.shields.io/badge/Email-C1121F?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://youtube.com/@Abdullah.Mahmoud2007"><img src="https://img.shields.io/badge/YouTube-B8321A?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://www.tiktok.com/@abdullahcodecanvas"><img src="https://img.shields.io/badge/TikTok-3B1D0E?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="https://www.instagram.com/abd3llah_cv/"><img src="https://img.shields.io/badge/Instagram-E8590C?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://facebook.com/profile.php?id=100079964976582"><img src="https://img.shields.io/badge/Facebook-FF8C1A?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 </p>
 
 ---
@@ -117,14 +117,14 @@ status: Open to collaborate 🤝
 ## 💭 Developer Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox" alt="Developer Quote" />
 </p>
 
 <!-- ============ FOOTER ============ -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=24C6DC&center=true&vCenter=true&width=500&lines=Keep+Learning.+Keep+Building.+Keep+Growing.+%E2%9C%A8" alt="Footer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=FF8C1A&center=true&vCenter=true&width=500&lines=Keep+Learning.+Keep+Building.+Keep+Growing.+%E2%9C%A8" alt="Footer" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24c6dc&height=120&section=footer" width="100%" alt="footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b1d0e,50:b8321a,100:ff8c1a&height=120&section=footer" width="100%" alt="footer" />
 </p>
